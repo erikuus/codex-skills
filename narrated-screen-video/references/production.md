@@ -22,24 +22,20 @@ Use small masks over visible email addresses, phone numbers, street addresses, a
 
 ## Speech and timing
 
-### OpenAI
-
-Use the existing OpenAI speech generation workflow with `gpt-4o-mini-tts`, voice `cedar` unless explicitly overridden, and WAV output. Check current supported APIs and voices before use. Keep credentials in their existing secure configuration and out of logs and production files.
-
-> Speak like a relaxed person showing a useful app to a friend. Warm, gentle lower register. Keep phrases connected and flowing. Pause between complete thoughts, not inside short clauses. No announcer delivery or exaggerated emphasis.
-
 ### ElevenLabs
 
-Use a voice explicitly requested by name or ID. For a female or male Estonian voice request, use the matching option below. Record reusable voices here by name and ID.
+Use ElevenLabs for narration by default, regardless of language. Another provider is optional when explicitly requested; check its current API and voice support before use. Keep credentials out of logs and production files.
+
+Use a voice explicitly requested by name or ID. For Estonian, use the matching default below unless the user selects another voice. For other languages, choose a voice suited to the language and audience and verify it with a short sample. Use the same selected voice throughout the video.
 
 | Language | Option | Voice | Voice ID |
 | --- | --- | --- | --- |
-| Estonian (`et`) | Female | Sarah | `EXAVITQu4vr4xnSDxMaL` |
-| Estonian (`et`) | Male | George | `JBFqnCBsd6RMkjVDRZzb` |
+| Estonian (`et`) | Female | Talia | `OZ0L6eISlOejga3XjDFt` |
+| Estonian (`et`) | Male | Eldrin | `6WwXjDDEMyNmFG95zycZ` |
 
-ElevenLabs lists both IDs as voices that expire on December 31, 2026. If an option is unavailable, offer to audition its suggested successor in Estonian. For Sarah, audition Talia (`OZ0L6eISlOejga3XjDFt`). For George, audition Eldrin (`6WwXjDDEMyNmFG95zycZ`). Show the proposed voice with the storyboard. [ElevenLabs voice transition guide](https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices)
+Show the proposed voice with the storyboard. Talia and Eldrin replace the retiring Sarah and George defaults. [ElevenLabs voice transition guide](https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices)
 
-For Estonian, audition a native voice when one is available to the account. Listen for natural stress and rhythm, a gentle lower register, and a relaxed conversational delivery.
+Audition the selected voice in the narration language before generating full takes. Listen for natural stress and rhythm, a gentle lower register, and a relaxed conversational delivery. For Estonian, consider an available native voice if the chosen sample does not sound natural.
 
 Provide `ELEVENLABS_API_KEY` through the environment of the process running the helper. Pass the selected ID with `--voice-id` and use it across the video. Replace `VOICE_ID` in the examples with the selected ID.
 
