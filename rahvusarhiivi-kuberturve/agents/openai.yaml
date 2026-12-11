@@ -1,0 +1,10 @@
+interface:
+  display_name: "Rahvusarhiivi küberturve"
+  short_description: "Õngitsuse hindamine ja turvaline käitumine tööl"
+  icon_small: "./assets/arhiivikilp.png"
+  icon_large: "./assets/arhiivikilp.png"
+  brand_color: "#203A35"
+  default_prompt: "Kasuta $rahvusarhiivi-kuberturve, et hinnata kahtlast tööalast sõnumit ja öelda, kuidas peaksin edasi tegutsema."
+
+policy:
+  allow_implicit_invocation: false
